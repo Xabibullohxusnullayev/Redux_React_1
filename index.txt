@@ -1,0 +1,12 @@
+rm -rf node_modules package-lock.json
+npm install
+npm start
+
+
+| Redux qismi | Real hayotdagi roli |
+| ----------- | ------------------- |
+| UI          | Mijoz               |
+| Action      | Buyurtma qog‘ozi    |
+| Dispatch    | Ofitsiant           |
+| Reducer     | Oshpaz              |
+| Store       | Oshxona ombori      |
